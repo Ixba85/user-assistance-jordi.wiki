@@ -1,3 +1,8 @@
+# Table of Contents 
+1. [My Topic Title](Title-of-my-document)
+2. [My Topic Subtitle](My-Topic-Subtitle)
+
+
 # Title of the document 
 ## Sub-title
 Here is my documentation. 
@@ -11,3 +16,6 @@ Here is my documentation.
 | Col4 text | Col5 text | Col6 text |
 
 ![This is my Dog](https://github.com/Ixba85/user-assistance-jordi/blob/main/20201017_164901.jpg)
+
+[jordicomasa@gmail.com](mailto:jordicomasa@gmail.com)
+
